@@ -5,8 +5,56 @@
 
 <div
 	class="bg-grey rounded-2xl border-2 shadow-2xl"
-	style="margin-bottom:2em;padding:1.5em;margin:auto;width:min(800px,80vw);height:1200px;display:flex;flex-direction:column"
+	style="margin-bottom:2em;padding:1.5em;margin:auto;width:min(800px,80vw);height:2050px;display:flex;flex-direction:column"
 >
+	<iframe
+		title="magnolia"
+		data-testid="embed-iframe"
+		style="border-radius:12px"
+		src="https://open.spotify.com/embed/track/7vha8EidtL7urXynkxVw8w?utm_source=generator"
+		width="100%"
+		height="100%"
+		frameBorder="0"
+		allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+		loading="lazy"
+	></iframe>
+	<div style="height:10em"></div>
+	<iframe
+		title="blush"
+		data-testid="embed-iframe"
+		style="border-radius:12px"
+		src="https://open.spotify.com/embed/track/1ewUyWa6ZWia6b745OZz12?utm_source=generator"
+		width="100%"
+		height="100%"
+		frameBorder="0"
+		allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+		loading="lazy"
+	></iframe>
+	<div style="height:10em"></div>
+	<iframe
+		title="no place like home"
+		data-testid="embed-iframe"
+		style="border-radius:12px"
+		src="https://open.spotify.com/embed/track/2NZwuEk8vaiaZEf67ak5Hu?utm_source=generator"
+		width="100%"
+		height="100%"
+		frameBorder="0"
+		allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+		loading="lazy"
+	></iframe>
+	<div style="height:10em"></div>
+	<iframe
+		title="first dance"
+		data-testid="embed-iframe"
+		style="border-radius:12px"
+		src="https://open.spotify.com/embed/track/53nsYmofit5D6fFDht4Yk1?utm_source=generator"
+		width="100%"
+		height="100%"
+		frameBorder="0"
+		allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+		loading="lazy"
+	></iframe>
+	<div style="height:10em"></div>
 	<iframe
 		data-testid="embed-iframe"
 		style="border-radius:12px"
